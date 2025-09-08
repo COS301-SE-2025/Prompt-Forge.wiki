@@ -34,7 +34,7 @@ Prompt Forge is a full-featured web-based platform designed to help individuals 
 - [Demo 1 Docs](Demo1.md)  
 - [Demo 2 Docs](Demo2.md)  
 - [Demo 3 Docs](Demo3.md)  
-- [Demo 4 Docs (Placeholder)](Demo4.md)  
+- [Demo 4 Docs](Demo4.md)  
 
 ---
 
