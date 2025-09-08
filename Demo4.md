@@ -1,4 +1,4 @@
-# 📑 Demo 4 Documentation (Planned)
+# 📑 Demo 4 Documentation
 
 Demo 4 is scheduled for **29 September 2025**.  
 This milestone will include showcasing **two wow factors** and the final refinements before project completion.
