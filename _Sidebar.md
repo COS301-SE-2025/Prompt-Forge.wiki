@@ -1,6 +1,6 @@
 # 🧭 Navigation
 
-- [🏠 Home](../README.md)
+- [🏠 Home](Home.md)
 
 ---
 
